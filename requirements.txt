@@ -1,0 +1,6 @@
+# Minimal runtime requirements (also declared in pyproject.toml).
+# The paper's results were produced with Python 3.14 and PyTorch 2.x on CPU.
+numpy>=1.22
+scipy>=1.8
+torch>=2.0
+matplotlib>=3.5

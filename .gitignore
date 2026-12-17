@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+
+# Trained models (download from the release page instead)
+*.pt
+*.pth
+checkpoints/*
+!checkpoints/README.md
+
+# Generated results; only the small files behind the published figures are tracked
+results/*
+!results/paper/
+results/paper/*
+!results/paper/*.mat
+*.mat
+!results/paper/*.mat
+
+# Figures written by the Python and MATLAB plotting scripts
+*.png
+*.pdf
+*.eps
+*.fig
+*.asv
+matlab/*.png
+matlab/*.pdf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

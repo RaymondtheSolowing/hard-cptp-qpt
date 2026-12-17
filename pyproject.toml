@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hardcptp-qpt"
+version = "1.0.0"
+description = "Hard-CPTP neural surrogates for physically valid reconstruction of non-Markovian quantum channels"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+    { name = "Pranav Yogeswaran" },
+    { name = "Pengju Chen" },
+]
+# license = { text = "TODO: choose a license (e.g. MIT) and update LICENSE" }
+keywords = ["quantum process tomography", "CPTP", "open quantum systems",
+            "non-Markovian", "neural network", "surrogate model"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = [
+    "numpy>=1.22",
+    "scipy>=1.8",
+    "torch>=2.0",
+    "matplotlib>=3.5",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+hardcptp-fig1 = "hardcptp_qpt.experiments.part1a:main"
+hardcptp-entanglement = "hardcptp_qpt.experiments.part1b:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

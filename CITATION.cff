@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "hardcptp-qpt: hard-CPTP neural surrogates for quantum process tomography"
+version: 1.0.0
+authors:
+  - family-names: Yogeswaran
+    given-names: Pranav
+    affiliation: Stevens Institute of Technology
+  - family-names: Chen
+    given-names: Pengju
+    affiliation: Stevens Institute of Technology
+# repository-code: <GITHUB-URL>
+preferred-citation:
+  type: article
+  title: "Hard-CPTP neural surrogates for physically valid reconstruction of non-Markovian quantum channels"
+  authors:
+    - family-names: Yogeswaran
+      given-names: Pranav
+    - family-names: Chen
+      given-names: Pengju
+  journal: "Academia Quantum"
+  year: 2026
+  notes: "Submitted"
