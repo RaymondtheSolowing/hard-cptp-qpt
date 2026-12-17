@@ -16,7 +16,7 @@ r = 4, 8, 16) with unconstrained regression and with post-hoc CPTP correction.
 ## Installation
 
 ```bash
-git clone https://github.com/DOGECHANN/hard-cptp-qpt.git
+git clone https://github.com/RaymondtheSolowing/hard-cptp-qpt.git
 cd hard-cptp-qpt
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -e ".[test]"
@@ -76,7 +76,7 @@ floating-point round-off.
 ### Trained checkpoints
 
 The 24 trained models used in the paper (about 28 MB) are attached to the
-[v1.0.0 release](https://github.com/DOGECHANN/hard-cptp-qpt/releases/tag/v1.0.0)
+[v1.0.0 release](https://github.com/RaymondtheSolowing/hard-cptp-qpt/releases/tag/v1.0.0)
 as `checkpoints.zip`. Unzip it into `checkpoints/` to skip training:
 
 ```bash

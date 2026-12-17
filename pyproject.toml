@@ -28,7 +28,7 @@ dependencies = [
 ]
 
 [project.urls]
-Repository = "https://github.com/DOGECHANN/hard-cptp-qpt"
+Repository = "https://github.com/RaymondtheSolowing/hard-cptp-qpt"
 
 [project.optional-dependencies]
 test = ["pytest>=7"]
