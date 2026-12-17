@@ -12,11 +12,12 @@ authors = [
     { name = "Pranav Yogeswaran" },
     { name = "Pengju Chen" },
 ]
-# license = { text = "TODO: choose a license (e.g. MIT) and update LICENSE" }
+license = { text = "MIT" }
 keywords = ["quantum process tomography", "CPTP", "open quantum systems",
             "non-Markovian", "neural network", "surrogate model"]
 classifiers = [
     "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
     "Topic :: Scientific/Engineering :: Physics",
 ]
 dependencies = [
@@ -25,6 +26,9 @@ dependencies = [
     "torch>=2.0",
     "matplotlib>=3.5",
 ]
+
+[project.urls]
+Repository = "https://github.com/DOGECHANN/hard-cptp-qpt"
 
 [project.optional-dependencies]
 test = ["pytest>=7"]

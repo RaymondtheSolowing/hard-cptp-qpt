@@ -9,7 +9,8 @@ authors:
   - family-names: Chen
     given-names: Pengju
     affiliation: Stevens Institute of Technology
-# repository-code: <GITHUB-URL>
+license: MIT
+repository-code: "https://github.com/DOGECHANN/hard-cptp-qpt"
 preferred-citation:
   type: article
   title: "Hard-CPTP neural surrogates for physically valid reconstruction of non-Markovian quantum channels"
